@@ -1,0 +1,55 @@
+{
+  "patients": [
+    {
+      "id": "p_1775628689615",
+      "name": "Haidar",
+      "age": 20,
+      "gender": "Male",
+      "blood": "B+",
+      "phone": "9886787240",
+      "address": "kolhar",
+      "doctor": "mubarak",
+      "diagnosis": "Daibetes",
+      "notes": "",
+      "weight": 70,
+      "height": 150,
+      "score": 40,
+      "level": "MEDIUM",
+      "flags": [
+        "CRITICAL SpO2"
+      ],
+      "createdAt": "2026-04-08T06:11:29.610Z",
+      "updatedAt": "2026-04-08T06:11:29.610Z",
+      "vitalsHistory": [
+        {
+          "id": "r_1775628689610",
+          "hr": 62,
+          "spo2": 75,
+          "bpS": 95,
+          "bpD": 75,
+          "temp": 98.6,
+          "resp": 15,
+          "score": 40,
+          "level": "MEDIUM",
+          "flags": [
+            "CRITICAL SpO2"
+          ],
+          "date": "4/8/2026",
+          "time": "11:41:29 AM",
+          "datetime": "2026-04-08T06:11:29.610Z",
+          "notes": ""
+        }
+      ]
+    }
+  ],
+  "alerts": [
+    {
+      "type": "medium",
+      "name": "Haidar",
+      "msg": "Risk Score: 40/100 - CRITICAL SpO2",
+      "time": "11:41:29 AM",
+      "date": "4/8/2026"
+    }
+  ],
+  "lastSaved": "2026-04-08T06:11:29.616Z"
+}
